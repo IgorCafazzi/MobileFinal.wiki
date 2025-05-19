@@ -1,0 +1,1 @@
+Ideia de como irá funcionar a navegação no site
