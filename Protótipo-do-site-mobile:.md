@@ -1,1 +1,0 @@
-Protótipo do site mobile:
