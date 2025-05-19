@@ -9,7 +9,7 @@ Imagens do protótipo a seguir:
 ![image](https://github.com/user-attachments/assets/73cd48a4-0a43-4a22-8ded-6ea7d736e61e)
 ![image](https://github.com/user-attachments/assets/f1df1fd1-1ee0-468d-8b51-833919c694d5)
 ![image](https://github.com/user-attachments/assets/4fee8017-a68c-4112-86cc-b48a1b12cad0)
-![image](https://github.com/user-attachments/assets/c69e9d83-cc4a-4ff0-91e7-55f4cd0295d3)
+![image](https://github.com/user-attachments/assets/7072e6fc-59e4-40b3-a623-86493c8483e0)
 ![image](https://github.com/user-attachments/assets/f38e5511-d47c-4fd4-b2e5-7a824ce53dc6)
 ![image](https://github.com/user-attachments/assets/28729bd0-d1fd-4f6b-a52b-942f81e89058)
 
