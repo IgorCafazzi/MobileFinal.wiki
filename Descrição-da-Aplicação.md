@@ -1,1 +1,1 @@
-aa
+Iremos aplicar funções de navegação, onde, na página inicial, ao clicar no banner de algum filme, o usuário será levado para as páginas de sinopse, informações e galeria de imagens do respectivo filme. Ainda na navegação, cada página terá um botão chamado 'Voltar', que redirecionará o usuário para a página inicial novamente.
