@@ -1,12 +1,13 @@
-**Descrição do Desenvolvimento do App**
+# **Descrição do Desenvolvimento do App**
 
 Este aplicativo foi desenvolvido em Flutter com o objetivo de apresentar informações detalhadas sobre filmes, incluindo sinopse, direção, elenco, prêmios, links oficiais e uma galeria de imagens exclusiva para cada título.
 
-**Planejamento**
+# **Planejamento**
+
 Planejamos o app primeiro fazendo o seu protótipo no canva. O protótipo inicialmente incluia tela inicial e 3 telas para cada filme, uma incluindo sinopse, outra incluindo informações gerais e outra para a galeria de imagens, porém decidimos na versão final deixar a tela de sinopse e informações gerais juntas, ficando assim 2 telas por filme e tela inicial.
 
 
-**Processo de Criação**
+# **Processo de Criação**
 
 Durante o desenvolvimento, utilizamos o Google Fonts para aplicar uma tipografia bonita, e o widget Stack com Image.asset para compor o background das telas.
 
