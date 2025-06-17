@@ -16,6 +16,7 @@ Imagens do protótipo a seguir:
 
 
 Versão não corrigida do Diagrama:
+
 ![image](https://github.com/user-attachments/assets/1e914624-5ffb-4191-8e9c-894aa0cbd073)
 
 
