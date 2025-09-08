@@ -1,6 +1,6 @@
 # **Descrição do Desenvolvimento do App**
 
-Este aplicativo foi desenvolvido em Flutter com o objetivo de apresentar informações detalhadas sobre filmes, incluindo sinopse, direção, elenco, prêmios, links oficiais e uma galeria de imagens exclusiva para cada título.
+Este aplicativo foi desenvolvido em Flutter com o objetivo de apresentar informações detalhadas sobre filmes, incluindo sinopse, direção, elenco, prêmios, links oficiais e uma galeria de imagens exclusiva para cada título. Também apresenta os jogos de inspiração para o nosso jogo, além de um arquivo JSON que lista os filmes e jogos.
 
 # **Planejamento**
 
