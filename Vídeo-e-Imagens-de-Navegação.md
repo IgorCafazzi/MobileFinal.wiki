@@ -32,3 +32,7 @@ Sonhos Roubados
 ![image](https://github.com/user-attachments/assets/861620ed-5cdf-4ba8-ab35-2ccf236f7c1e)
 
 ![image](https://github.com/user-attachments/assets/df78e6ca-90d5-4283-a682-4696bd84ee4f)
+
+Galeria de Jogos
+
+<img width="1920" height="950" alt="galeriajogos" src="https://github.com/user-attachments/assets/f31363ef-0df1-4280-961f-a7bb56b6251d" />
