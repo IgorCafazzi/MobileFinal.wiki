@@ -35,8 +35,8 @@ Sonhos Roubados
 
 Galeria de Jogos
 
-<img width="1200" height="500" alt="galeriajogos" src="https://github.com/user-attachments/assets/f31363ef-0df1-4280-961f-a7bb56b6251d" />
+<img width="700" height="500" alt="galeriajogos" src="https://github.com/user-attachments/assets/f31363ef-0df1-4280-961f-a7bb56b6251d" />
 
 JSON
 
-<img width="1200" height="500" alt="JSON" src="https://github.com/user-attachments/assets/31ec0bf2-82da-41c1-958a-de3c87182ec1" />
+<img width="700" height="500" alt="JSON" src="https://github.com/user-attachments/assets/31ec0bf2-82da-41c1-958a-de3c87182ec1" />
