@@ -4,7 +4,7 @@ Este aplicativo foi desenvolvido em Flutter com o objetivo de apresentar informa
 
 # **Planejamento**
 
-Planejamos o app primeiro fazendo o seu protótipo no canva. O protótipo inicialmente incluia tela inicial e 3 telas para cada filme, uma incluindo sinopse, outra incluindo informações gerais e outra para a galeria de imagens, porém decidimos na versão final deixar a tela de sinopse e informações gerais juntas, ficando assim 2 telas por filme e tela inicial.
+Planejamos o app primeiro fazendo o seu protótipo no canva. O protótipo inicialmente incluia tela inicial e 3 telas para cada filme, uma incluindo sinopse, outra incluindo informações gerais e outra para a galeria de imagens, porém decidimos na versão final deixar a tela de sinopse e informações gerais juntas, ficando assim 2 telas por filme e tela inicial. Fizemos o mesmo com a parte dos jogos, aplicando um padrão no projeto.
 
 
 # **Processo de Criação**
