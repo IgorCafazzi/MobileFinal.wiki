@@ -13,6 +13,7 @@ Imagens do protótipo a seguir:
 ![image](https://github.com/user-attachments/assets/7e8a7ab1-ad87-4fb0-ae0f-af2b365a4328)
 ![image](https://github.com/user-attachments/assets/f38e5511-d47c-4fd4-b2e5-7a824ce53dc6)
 ![image](https://github.com/user-attachments/assets/28729bd0-d1fd-4f6b-a52b-942f81e89058)
+<img width="367" height="708" alt="image" src="https://github.com/user-attachments/assets/2b411508-0c40-4fb5-ae17-5aba5e1b1b25" />
 
 
 Versão não corrigida do Diagrama:
