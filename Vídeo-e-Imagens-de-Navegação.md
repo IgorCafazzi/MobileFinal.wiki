@@ -39,4 +39,4 @@ Galeria de Jogos
 
 JSON
 
-<img width="1920" height="908" alt="JSON" src="https://github.com/user-attachments/assets/31ec0bf2-82da-41c1-958a-de3c87182ec1" />
+<img width="1920" height="500" alt="JSON" src="https://github.com/user-attachments/assets/31ec0bf2-82da-41c1-958a-de3c87182ec1" />
